@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events at Burghausen Castle - Festivals, Concerts & Exhibitions</title>
+    <meta name="description" content="Discover upcoming events at Burghausen Castle including medieval festivals, jazz concerts, exhibitions, and special cultural programs.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="disclaimer">
+        ⚠️ DISCLAIMER: This website is non-commercial and is part of a study assignment for Digital & Services Marketing, European Campus Rottal-Inn.
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🏰 Burghausen Castle</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="visit.html">Plan Your Visit</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="events.html" class="active">Events</a></li>
+                <li><a href="vr-tour.html"><i class="fas fa-vr-cardboard"></i> VR Tour</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header" style="background-image: url('images/PHOTO-2026-02-02-22-31-47.jpg'); background-size: cover; background-position: center;">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1>Events & Experiences</h1>
+            <p>Celebrate history, culture, and music at the world's longest castle</p>
+        </div>
+    </section>
+
+    <!-- Event Video Highlights -->
+    <section style="background: #fff; padding: 60px 0;">
+        <div class="container">
+            <h2 class="section-title">Event Highlights</h2>
+            <div style="max-width: 900px; margin: 30px auto; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.2);">
+                <video controls autoplay muted loop style="width: 100%; display: block;">
+                    <source src="images/VIDEO-2026-02-02-22-31-47 2.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <p style="text-align: center; color: #666; margin-top: 20px;">
+                🎥 Experience the magic of our medieval festivals and cultural events
+            </p>
+        </div>
+    </section>
+
+    <!-- Events Calendar -->
+    <section class="events-calendar">
+        <div class="container">
+            <h2 class="section-title">Upcoming Events 2026</h2>
+            
+            <div class="event-filters">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="festivals">Festivals</button>
+                <button class="filter-btn" data-filter="concerts">Concerts</button>
+                <button class="filter-btn" data-filter="exhibitions">Exhibitions</button>
+                <button class="filter-btn" data-filter="workshops">Workshops</button>
+            </div>
+
+            <div class="events-list">
+                <!-- March Events -->
+                <div class="event-item" data-category="festivals">
+                    <div class="event-image-placeholder">
+                        <p>⚔️ Knights in armor</p>
+                    </div>
+                    <div class="event-info">
+                        <div class="event-date-badge">
+                            <span class="month">MAR</span>
+                            <span class="day">15</span>
+                        </div>
+                        <div class="event-content">
+                            <span class="event-category">Medieval Festival</span>
+                            <h3>Medieval Knight Tournament</h3>
+                            <p class="event-description">
+                                Step back in time to witness authentic medieval combat! Professional reenactors showcase jousting, sword fighting, and archery. Watch knights in full armor compete for honor, enjoy traditional minstrel music, and taste medieval cuisine. A spectacle for the whole family!
+                            </p>
+                            <div class="event-details-grid">
+                                <div class="detail">
+                                    <strong>⏰ Time:</strong> 11:00 AM - 6:00 PM
+                                </div>
+                                <div class="detail">
+                                    <strong>💶 Price:</strong> €15 adults | €8 children
+                                </div>
+                                <div class="detail">
+                                    <strong>📍 Location:</strong> Main Castle Courtyard
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">Register Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- April Events -->
+                <div class="event-item" data-category="concerts">
+                    <div class="event-image-placeholder">
+                        <p>🕯️ Candlelit castle halls</p>
+                    </div>
+                    <div class="event-info">
+                        <div class="event-date-badge">
+                            <span class="month">APR</span>
+                            <span class="day">22</span>
+                        </div>
+                        <div class="event-content">
+                            <span class="event-category">Special Tour</span>
+                            <h3>Castle by Candlelight - Spring Edition</h3>
+                            <p class="event-description">
+                                Experience the magical ambiance of Burghausen Castle illuminated by hundreds of candles. This exclusive evening tour takes you through dimly lit corridors and chambers while a medieval music ensemble performs period pieces. Includes welcome drink and traditional snacks.
+                            </p>
+                            <div class="event-details-grid">
+                                <div class="detail">
+                                    <strong>⏰ Time:</strong> 7:00 PM - 9:30 PM
+                                </div>
+                                <div class="detail">
+                                    <strong>💶 Price:</strong> €22 per person
+                                </div>
+                                <div class="detail">
+                                    <strong>📍 Location:</strong> All Castle Courtyards
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">Book Tickets</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- May Events -->
+                <div class="event-item" data-category="exhibitions">
+                    <div class="event-image-placeholder">
+                        <p>📷 Historical photographs</p>
+                    </div>
+                    <div class="event-info">
+                        <div class="event-date-badge">
+                            <span class="month">MAY</span>
+                            <span class="day">10-31</span>
+                        </div>
+                        <div class="event-content">
+                            <span class="event-category">Exhibition</span>
+                            <h3>"Castle Through Time" Photography Exhibition</h3>
+                            <p class="event-description">
+                                Rare historical photographs document the castle's transformation from the 1880s to present day. See restoration work, daily life, and dramatic changes through 140 years. Features never-before-seen images from private archives, including WWII era photos.
+                            </p>
+                            <div class="event-details-grid">
+                                <div class="detail">
+                                    <strong>⏰ Time:</strong> Museum opening hours
+                                </div>
+                                <div class="detail">
+                                    <strong>💶 Price:</strong> Included in museum ticket
+                                </div>
+                                <div class="detail">
+                                    <strong>📍 Location:</strong> Photography Museum
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- June Events -->
+                <div class="event-item" data-category="workshops">
+                    <div class="event-image-placeholder">
+                        <p>🎨 Art workshop scene</p>
+                    </div>
+                    <div class="event-info">
+                        <div class="event-date-badge">
+                            <span class="month">JUN</span>
+                            <span class="day">05</span>
+                        </div>
+                        <div class="event-content">
+                            <span class="event-category">Workshop</span>
+                            <h3>Medieval Crafts Workshop for Kids</h3>
+                            <p class="event-description">
+                                Children ages 7-14 learn authentic medieval crafts! Make your own illuminated manuscript page, try calligraphy with quill and ink, create a coat of arms, and learn basic blacksmithing (supervised). Each child takes home their creations.
+                            </p>
+                            <div class="event-details-grid">
+                                <div class="detail">
+                                    <strong>⏰ Time:</strong> 10:00 AM - 2:00 PM
+                                </div>
+                                <div class="detail">
+                                    <strong>💶 Price:</strong> €18 per child (materials included)
+                                </div>
+                                <div class="detail">
+                                    <strong>📍 Location:</strong> Workshop Hall
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">Sign Up</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- June Jazz Festival -->
+                <div class="event-item featured-event" data-category="concerts festivals">
+                    <div class="featured-badge">⭐ Major Event</div>
+                    <div class="event-image-placeholder">
+                        <p>🎺 Jazz musicians performing</p>
+                    </div>
+                    <div class="event-info">
+                        <div class="event-date-badge">
+                            <span class="month">JUN</span>
+                            <span class="day">20-28</span>
+                        </div>
+                        <div class="event-content">
+                            <span class="event-category">Music Festival</span>
+                            <h3>Burghausen International Jazz Week 2026</h3>
+                            <p class="event-description">
+                                One of Europe's premier jazz festivals returns to the castle! 9 days of world-class performances featuring international stars and emerging artists. Multiple stages across castle courtyards, late-night jam sessions, workshops, and masterclasses. Over 40 concerts ranging from traditional to avant-garde jazz.
+                            </p>
+                            <div class="event-highlights">
+                                <h4>Featured Artists:</h4>
+                                <ul>
+                                    <li>🎷 Grammy Award-winning saxophonist Marcus Miller</li>
+                                    <li>🎹 Legendary pianist Herbie Hancock</li>
+                                    <li>🎺 European Jazz Orchestra</li>
+                                    <li>🎵 Plus 30+ international acts</li>
+                                </ul>
+                            </div>
+                            <div class="event-details-grid">
+                                <div class="detail">
+                                    <strong>⏰ Time:</strong> Daily 6:00 PM - Midnight
+                                </div>
+                                <div class="detail">
+                                    <strong>💶 Price:</strong> Day pass €45 | Festival pass €180
+                                </div>
+                                <div class="detail">
+                                    <strong>📍 Location:</strong> Multiple Castle Venues
+                                </div>
+                            </div>
+                            <button class="btn btn-primary btn-large">Get Festival Tickets</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- July Events -->
+                <div class="event-item" data-category="workshops">
+                    <div class="event-image-placeholder">
+                        <p>📸 Photography equipment</p>
+                    </div>
+                    <div class="event-info">
+                        <div class="event-date-badge">
+                            <span class="month">JUL</span>
+                            <span class="day">14</span>
+                        </div>
+                        <div class="event-content">
+                            <span class="event-category">Photography Workshop</span>
+                            <h3>Sunrise Photography Workshop</h3>
+                            <p class="event-description">
+                                Professional photographer leads you through golden hour photography at the castle. Learn composition, HDR techniques, and architectural photography. All skill levels welcome. Breakfast included after the shoot.
+                            </p>
+                            <div class="event-details-grid">
+                                <div class="detail">
+                                    <strong>⏰ Time:</strong> 5:30 AM - 9:00 AM
+                                </div>
+                                <div class="detail">
+                                    <strong>💶 Price:</strong> €35 per person
+                                </div>
+                                <div class="detail">
+                                    <strong>📍 Location:</strong> Various Viewpoints
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">Join Workshop</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- August Events -->
+                <div class="event-item" data-category="festivals">
+                    <div class="event-image-placeholder">
+                        <p>🎪 Medieval market stalls</p>
+                    </div>
+                    <div class="event-info">
+                        <div class="event-date-badge">
+                            <span class="month">AUG</span>
+                            <span class="day">08-10</span>
+                        </div>
+                        <div class="event-content">
+                            <span class="event-category">Medieval Festival</span>
+                            <h3>Medieval Market & Crafts Fair</h3>
+                            <p class="event-description">
+                                The castle transforms into a bustling medieval marketplace! Over 100 artisans demonstrate traditional crafts: blacksmithing, pottery, leatherwork, weaving. Try authentic medieval foods, watch street performers, jugglers, and fire eaters. Children's activities include costume rental and treasure hunts.
+                            </p>
+                            <div class="event-details-grid">
+                                <div class="detail">
+                                    <strong>⏰ Time:</strong> 10:00 AM - 8:00 PM daily
+                                </div>
+                                <div class="detail">
+                                    <strong>💶 Price:</strong> €12 adults | €6 children | Family €28
+                                </div>
+                                <div class="detail">
+                                    <strong>📍 Location:</strong> All Six Courtyards
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">Get Tickets</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- September Events -->
+                <div class="event-item" data-category="concerts">
+                    <div class="event-image-placeholder">
+                        <p>🎻 Classical orchestra</p>
+                    </div>
+                    <div class="event-info">
+                        <div class="event-date-badge">
+                            <span class="month">SEP</span>
+                            <span class="day">20</span>
+                        </div>
+                        <div class="event-content">
+                            <span class="event-category">Classical Concert</span>
+                            <h3>Castle Serenade - Open Air Concert</h3>
+                            <p class="event-description">
+                                Munich Philharmonic Orchestra performs Mozart and Beethoven under the stars in the main courtyard. Bring your own picnic or enjoy catered options. Premium seating includes champagne reception.
+                            </p>
+                            <div class="event-details-grid">
+                                <div class="detail">
+                                    <strong>⏰ Time:</strong> 8:00 PM - 10:30 PM
+                                </div>
+                                <div class="detail">
+                                    <strong>💶 Price:</strong> €35-€75 (seating categories)
+                                </div>
+                                <div class="detail">
+                                    <strong>📍 Location:</strong> Main Courtyard
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">Book Seats</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- December Events -->
+                <div class="event-item" data-category="festivals">
+                    <div class="event-image-placeholder">
+                        <p>🎄 Christmas market</p>
+                    </div>
+                    <div class="event-info">
+                        <div class="event-date-badge">
+                            <span class="month">DEC</span>
+                            <span class="day">01-23</span>
+                        </div>
+                        <div class="event-content">
+                            <span class="event-category">Christmas Event</span>
+                            <h3>Medieval Christmas Market</h3>
+                            <p class="event-description">
+                                Experience a truly authentic medieval Christmas! No modern decorations - only candles, torches, and traditional crafts. Mulled wine, roasted chestnuts, handmade gifts, live nativity scene, and carolers in period costume. The most atmospheric Christmas market in Bavaria!
+                            </p>
+                            <div class="event-details-grid">
+                                <div class="detail">
+                                    <strong>⏰ Time:</strong> Daily 4:00 PM - 9:00 PM
+                                </div>
+                                <div class="detail">
+                                    <strong>💶 Price:</strong> Free entry (purchases optional)
+                                </div>
+                                <div class="detail">
+                                    <strong>📍 Location:</strong> Main Courtyards
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">More Info</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Booking Info -->
+    <section class="booking-info">
+        <div class="container">
+            <h2 class="section-title">Event Booking Information</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>🎫 How to Book</h3>
+                    <p>Book online through our website for guaranteed entry and best prices. Tickets also available at castle entrance (subject to availability). Early bird discounts for advance bookings!</p>
+                </div>
+                <div class="info-card">
+                    <h3>🔄 Cancellation Policy</h3>
+                    <p>Full refund if cancelled 7+ days before event. 50% refund 3-6 days before. No refund within 48 hours of event. Weather cancellations receive full refund or transfer to another date.</p>
+                </div>
+                <div class="info-card">
+                    <h3>♿ Accessibility</h3>
+                    <p>All events are wheelchair accessible in main courtyards. Contact us in advance for special seating arrangements or assistance requirements. Sign language interpretation available upon request (2 weeks notice).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Never Miss an Event!</h2>
+                <p>Subscribe to our newsletter for early access to tickets, exclusive offers, and event announcements</p>
+                <form class="newsletter-form-large">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+                <p class="newsletter-note">📧 We send updates monthly. Unsubscribe anytime. Your email is safe with us.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Burghausen Castle</h3>
+                    <p>World's Longest Castle<br>
+                    Burghausen, Bavaria, Germany</p>
+                    <div class="social-links">
+                        <a href="#">📷 Instagram</a>
+                        <a href="#">👥 Facebook</a>
+                        <a href="#">🎵 TikTok</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About the Castle</a></li>
+                        <li><a href="visit.html">Visitor Information</a></li>
+                        <li><a href="events.html">Events Calendar</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Visit Us</h3>
+                    <p>📍 Burg 48, 84489 Burghausen<br>
+                    📞 +49 8677 4659<br>
+                    ✉️ info@burghausen-castle.com<br>
+                    🕒 Open daily 9:00 - 18:00</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Stay updated with latest events and offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Burghausen Castle Digital Marketing Campaign | Student Project - Non-Commercial</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

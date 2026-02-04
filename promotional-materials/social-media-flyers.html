@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burghausen Castle - Social Media Flyers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Montserrat:wght@400;600;700;800&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #1a1a1a;
+            padding: 40px 20px;
+            color: white;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+            color: #FFD700;
+        }
+
+        .header p {
+            color: #aaa;
+            font-size: 16px;
+        }
+
+        .flyers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .flyer-container {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .flyer-container:hover {
+            transform: translateY(-10px);
+        }
+
+        .flyer-info {
+            padding: 20px;
+            background: #f5f5f5;
+            text-align: center;
+        }
+
+        .flyer-info h3 {
+            color: #8B4513;
+            margin-bottom: 5px;
+            font-size: 18px;
+        }
+
+        .flyer-info p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Instagram Post Flyer 1 - Hero Introduction */
+        .flyer-instagram-1 {
+            width: 100%;
+            aspect-ratio: 1/1;
+            background: linear-gradient(135deg, #8B4513 0%, #5a2d0f 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .flyer-instagram-1::before {
+            content: '';
+            position: absolute;
+            width: 300%;
+            height: 300%;
+            background: url('../website/images/Aerial_image_of_Burghausen_Castle.jpg');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.3;
+            top: -100%;
+            left: -100%;
+        }
+
+        .flyer-instagram-1 .content {
+            position: relative;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 50px 40px;
+            text-align: center;
+        }
+
+        .flyer-instagram-1 .badge {
+            background: #FFD700;
+            color: #8B4513;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 14px;
+            align-self: center;
+            box-shadow: 0 5px 20px rgba(218, 165, 32, 0.4);
+        }
+
+        .flyer-instagram-1 h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 48px;
+            color: #FFD700;
+            text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7);
+            line-height: 1.2;
+            margin: 20px 0;
+        }
+
+        .flyer-instagram-1 .stat {
+            font-size: 72px;
+            font-weight: 900;
+            color: white;
+            text-shadow: 4px 4px 15px rgba(0, 0, 0, 0.8);
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .flyer-instagram-1 .stat-label {
+            font-size: 20px;
+            color: #FFD700;
+            margin-top: 10px;
+        }
+
+        .flyer-instagram-1 .cta {
+            background: white;
+            color: #8B4513;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 16px;
+            align-self: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Instagram Post Flyer 2 - Event Announcement */
+        .flyer-instagram-2 {
+            width: 100%;
+            aspect-ratio: 1/1;
+            background: linear-gradient(to bottom, #2F4F4F 0%, #1a2828 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .flyer-instagram-2 .bg-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 60%;
+            background: url('../website/images/PHOTO-2026-02-02-22-31-47.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .flyer-instagram-2 .bg-image::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 100px;
+            background: linear-gradient(to bottom, transparent, #2F4F4F);
+        }
+
+        .flyer-instagram-2 .content {
+            position: relative;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 40px;
+            color: white;
+        }
+
+        .flyer-instagram-2 .date-badge {
+            background: #DAA520;
+            color: #1a1a1a;
+            padding: 15px 25px;
+            border-radius: 15px;
+            font-weight: 800;
+            font-size: 18px;
+            align-self: flex-start;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 20px rgba(218, 165, 32, 0.5);
+        }
+
+        .flyer-instagram-2 h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            margin-bottom: 15px;
+            color: #FFD700;
+            line-height: 1.1;
+        }
+
+        .flyer-instagram-2 .details {
+            font-size: 16px;
+            margin-bottom: 20px;
+            opacity: 0.95;
+        }
+
+        .flyer-instagram-2 .hashtags {
+            font-size: 14px;
+            color: #DAA520;
+            margin-top: 10px;
+        }
+
+        /* Instagram Story Flyer */
+        .flyer-story {
+            width: 100%;
+            aspect-ratio: 9/16;
+            background: url('../website/images/germany-bavaria-burghausen-city-view-of-old-town-and-castle-salzach-river-RT68X7.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .flyer-story::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(139, 69, 19, 0.9) 100%);
+        }
+
+        .flyer-story .content {
+            position: relative;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 60px 40px;
+        }
+
+        .flyer-story .top-badge {
+            background: rgba(255, 215, 0, 0.95);
+            color: #8B4513;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 16px;
+            align-self: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .flyer-story .main-text {
+            text-align: center;
+            color: white;
+        }
+
+        .flyer-story h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 56px;
+            color: #FFD700;
+            text-shadow: 4px 4px 20px rgba(0, 0, 0, 0.8);
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .flyer-story .subtitle {
+            font-size: 24px;
+            color: white;
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+            margin-bottom: 30px;
+        }
+
+        .flyer-story .swipe-up {
+            background: white;
+            color: #8B4513;
+            padding: 20px 50px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 18px;
+            align-self: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            margin-top: 20px;
+        }
+
+        /* Facebook Event Flyer */
+        .flyer-facebook {
+            width: 100%;
+            aspect-ratio: 1.91/1;
+            background: linear-gradient(135deg, #6d3510 0%, #8B4513 50%, #6d3510 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .flyer-facebook .pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                repeating-linear-gradient(45deg, transparent, transparent 30px, rgba(255,255,255,0.03) 30px, rgba(255,255,255,0.03) 60px);
+        }
+
+        .flyer-facebook .content {
+            position: relative;
+            height: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            padding: 50px;
+            align-items: center;
+        }
+
+        .flyer-facebook .left {
+            color: white;
+        }
+
+        .flyer-facebook .event-type {
+            background: #FFD700;
+            color: #8B4513;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .flyer-facebook h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            color: #FFD700;
+            margin-bottom: 25px;
+            line-height: 1.1;
+        }
+
+        .flyer-facebook .info-grid {
+            display: grid;
+            gap: 15px;
+        }
+
+        .flyer-facebook .info-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 16px;
+        }
+
+        .flyer-facebook .icon {
+            font-size: 24px;
+        }
+
+        .flyer-facebook .right {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 215, 0, 0.3);
+            color: white;
+            text-align: center;
+        }
+
+        .flyer-facebook .price {
+            font-size: 64px;
+            font-weight: 900;
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+
+        .flyer-facebook .price-label {
+            font-size: 18px;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+
+        .flyer-facebook .cta-button {
+            background: #FFD700;
+            color: #8B4513;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 16px;
+            display: inline-block;
+            margin-top: 15px;
+            box-shadow: 0 10px 30px rgba(218, 165, 32, 0.4);
+        }
+
+        /* TikTok Vertical Flyer */
+        .flyer-tiktok {
+            width: 100%;
+            aspect-ratio: 9/16;
+            background: #000;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .flyer-tiktok video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.6;
+        }
+
+        .flyer-tiktok .overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, transparent 100%);
+            padding: 80px 40px 40px;
+            color: white;
+        }
+
+        .flyer-tiktok h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 48px;
+            font-weight: 900;
+            margin-bottom: 15px;
+            color: #FFD700;
+            text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.8);
+        }
+
+        .flyer-tiktok .description {
+            font-size: 18px;
+            margin-bottom: 25px;
+            line-height: 1.4;
+        }
+
+        .flyer-tiktok .stats {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+
+        .flyer-tiktok .stat-item {
+            text-align: center;
+        }
+
+        .flyer-tiktok .stat-number {
+            font-size: 32px;
+            font-weight: 900;
+            color: #FFD700;
+        }
+
+        .flyer-tiktok .stat-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            opacity: 0.8;
+        }
+
+        .flyer-tiktok .tags {
+            font-size: 14px;
+            color: #FFD700;
+            font-weight: 600;
+        }
+
+        /* LinkedIn Professional Flyer */
+        .flyer-linkedin {
+            width: 100%;
+            aspect-ratio: 1.91/1;
+            background: white;
+            position: relative;
+        }
+
+        .flyer-linkedin .content {
+            height: 100%;
+            display: grid;
+            grid-template-columns: 45% 55%;
+        }
+
+        .flyer-linkedin .image-side {
+            background: url('../website/images/historic-hall-burghausen-castle-dates-th-century-historic-hall-burghausen-castle-dates-th-century-296351997.webp');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .flyer-linkedin .image-side::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 100px;
+            background: linear-gradient(to right, transparent, white);
+        }
+
+        .flyer-linkedin .text-side {
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: white;
+        }
+
+        .flyer-linkedin .logo {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .flyer-linkedin h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #8B4513;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .flyer-linkedin .description {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .flyer-linkedin .highlights {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 25px;
+        }
+
+        .flyer-linkedin .highlight {
+            text-align: center;
+        }
+
+        .flyer-linkedin .highlight-number {
+            font-size: 36px;
+            font-weight: 800;
+            color: #DAA520;
+        }
+
+        .flyer-linkedin .highlight-label {
+            font-size: 12px;
+            color: #666;
+            text-transform: uppercase;
+        }
+
+        .flyer-linkedin .cta {
+            background: #8B4513;
+            color: white;
+            padding: 15px 35px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 16px;
+            display: inline-block;
+            align-self: flex-start;
+        }
+
+        .download-btn {
+            background: #4CAF50;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 14px;
+            margin-top: 15px;
+            display: block;
+            width: 100%;
+            transition: background 0.3s ease;
+        }
+
+        .download-btn:hover {
+            background: #45a049;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .header, .flyer-info, .download-btn {
+                display: none;
+            }
+            .flyers-grid {
+                display: block;
+            }
+            .flyer-container {
+                page-break-after: always;
+                margin: 0;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🏰 Burghausen Castle Social Media Flyers</h1>
+        <p>Professional Canva-style designs ready for Instagram, Facebook, TikTok & LinkedIn</p>
+    </div>
+
+    <div class="flyers-grid">
+        <!-- Instagram Post 1 - Hero Introduction -->
+        <div class="flyer-container">
+            <div class="flyer-instagram-1">
+                <div class="content">
+                    <div class="badge">🏆 GUINNESS WORLD RECORD</div>
+                    <div>
+                        <h2>Burghausen<br>Castle</h2>
+                        <div class="stat">1,051m</div>
+                        <div class="stat-label">World's Longest Castle</div>
+                    </div>
+                    <div class="cta">Discover More →</div>
+                </div>
+            </div>
+            <div class="flyer-info">
+                <h3>Instagram Post - Hero Introduction</h3>
+                <p>1080x1080px | Perfect for feed posts</p>
+                <button class="download-btn" onclick="downloadFlyer(this, 'Instagram_Hero_Post.png')">Download PNG</button>
+            </div>
+        </div>
+
+        <!-- Instagram Post 2 - Event Announcement -->
+        <div class="flyer-container">
+            <div class="flyer-instagram-2">
+                <div class="bg-image"></div>
+                <div class="content">
+                    <div class="date-badge">📅 MARCH 15, 2026</div>
+                    <h2>Medieval Knight<br>Tournament</h2>
+                    <div class="details">
+                        ⚔️ Jousting & Sword Fighting<br>
+                        🏰 Main Castle Courtyard<br>
+                        🎫 €15 Adults | €8 Children
+                    </div>
+                    <div class="hashtags">#BurghausenCastle #MedievalFestival #Bavaria</div>
+                </div>
+            </div>
+            <div class="flyer-info">
+                <h3>Instagram Post - Event Announcement</h3>
+                <p>1080x1080px | Event promotion</p>
+                <button class="download-btn" onclick="downloadFlyer(this, 'Instagram_Event_Post.png')">Download PNG</button>
+            </div>
+        </div>
+
+        <!-- Instagram Story -->
+        <div class="flyer-container">
+            <div class="flyer-story">
+                <div class="content">
+                    <div class="top-badge">✨ HIDDEN GEM</div>
+                    <div class="main-text">
+                        <h2>Explore Bavaria's<br>Best Secret</h2>
+                        <div class="subtitle">1000+ Years of History</div>
+                        <div class="swipe-up">Swipe Up</div>
+                    </div>
+                </div>
+            </div>
+            <div class="flyer-info">
+                <h3>Instagram Story Template</h3>
+                <p>1080x1920px | Story format</p>
+                <button class="download-btn" onclick="downloadFlyer(this, 'Instagram_Story.png')">Download PNG</button>
+            </div>
+        </div>
+
+        <!-- Facebook Event Cover -->
+        <div class="flyer-container">
+            <div class="flyer-facebook">
+                <div class="pattern"></div>
+                <div class="content">
+                    <div class="left">
+                        <div class="event-type">🎭 CULTURAL EVENT</div>
+                        <h2>Castle by<br>Candlelight</h2>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="icon">📅</span>
+                                <span>April 22, 2026 | 7:00 PM</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="icon">📍</span>
+                                <span>Burghausen Castle, Bavaria</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="icon">🎵</span>
+                                <span>Medieval Music Ensemble</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="icon">🍷</span>
+                                <span>Welcome Drink Included</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right">
+                        <div class="price">€22</div>
+                        <div class="price-label">Per Person</div>
+                        <div style="font-size: 14px; opacity: 0.9; margin-bottom: 15px;">
+                            ✓ Candlelit Tour<br>
+                            ✓ Live Music<br>
+                            ✓ Traditional Snacks
+                        </div>
+                        <div class="cta-button">Book Now</div>
+                    </div>
+                </div>
+            </div>
+            <div class="flyer-info">
+                <h3>Facebook Event Cover</h3>
+                <p>1920x1005px | Facebook event header</p>
+                <button class="download-btn" onclick="downloadFlyer(this, 'Facebook_Event_Cover.png')">Download PNG</button>
+            </div>
+        </div>
+
+        <!-- TikTok Vertical Video Cover -->
+        <div class="flyer-container">
+            <div class="flyer-tiktok">
+                <video muted loop autoplay playsinline>
+                    <source src="../website/images/VIDEO-2026-02-02-22-31-43.mp4" type="video/mp4">
+                </video>
+                <div class="overlay">
+                    <h2>POV: You Visit<br>Bavaria's Longest<br>Castle</h2>
+                    <div class="description">
+                        📍 1,051 meters of pure medieval magic ✨
+                    </div>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number">1025</div>
+                            <div class="stat-label">Year Built</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">6</div>
+                            <div class="stat-label">Courtyards</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5★</div>
+                            <div class="stat-label">Rating</div>
+                        </div>
+                    </div>
+                    <div class="tags">#castle #bavaria #travel #medieval #germany</div>
+                </div>
+            </div>
+            <div class="flyer-info">
+                <h3>TikTok Video Cover</h3>
+                <p>1080x1920px | Vertical video format</p>
+                <button class="download-btn" onclick="downloadFlyer(this, 'TikTok_Cover.png')">Download PNG</button>
+            </div>
+        </div>
+
+        <!-- LinkedIn Professional Post -->
+        <div class="flyer-container">
+            <div class="flyer-linkedin">
+                <div class="content">
+                    <div class="image-side"></div>
+                    <div class="text-side">
+                        <div class="logo">🏰</div>
+                        <h2>Digital Marketing Case Study</h2>
+                        <div class="description">
+                            Burghausen Castle leverages digital channels to increase visitor engagement by 40% and boost bookings by 30% through strategic content marketing and social media campaigns.
+                        </div>
+                        <div class="highlights">
+                            <div class="highlight">
+                                <div class="highlight-number">+50%</div>
+                                <div class="highlight-label">Website Traffic</div>
+                            </div>
+                            <div class="highlight">
+                                <div class="highlight-number">+40%</div>
+                                <div class="highlight-label">Engagement</div>
+                            </div>
+                            <div class="highlight">
+                                <div class="highlight-number">2,500</div>
+                                <div class="highlight-label">New Followers</div>
+                            </div>
+                        </div>
+                        <div class="cta">Read Full Case Study</div>
+                    </div>
+                </div>
+            </div>
+            <div class="flyer-info">
+                <h3>LinkedIn Professional Post</h3>
+                <p>1200x628px | LinkedIn article cover</p>
+                <button class="download-btn" onclick="downloadFlyer(this, 'LinkedIn_Post.png')">Download PNG</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function downloadFlyer(button, filename) {
+            // This would require html2canvas library for actual download
+            // For now, show instructions
+            alert('To download:\n\n1. Right-click on the flyer above\n2. Select "Save image as..."\n3. Save with filename: ' + filename + '\n\nOr use browser Print > Save as PDF for high quality output.');
+        }
+
+        // Instructions for using with Canva
+        setTimeout(function() {
+            console.log('%c📸 Social Media Flyer Templates Ready!', 'font-size: 20px; color: #FFD700; font-weight: bold;');
+            console.log('%cHow to use these templates:', 'font-size: 14px; color: #8B4513;');
+            console.log('1. Take screenshots of each flyer design');
+            console.log('2. Upload to Canva as design inspiration');
+            console.log('3. Customize text, colors, and images');
+            console.log('4. Export for social media posting');
+            console.log(' ');
+            console.log('%cTemplate Sizes:', 'font-size: 14px; color: #DAA520;');
+            console.log('Instagram Post: 1080x1080px (square)');
+            console.log('Instagram Story: 1080x1920px (vertical)');
+            console.log('Facebook Event: 1920x1005px (landscape)');
+            console.log('TikTok: 1080x1920px (vertical)');
+            console.log('LinkedIn: 1200x628px (landscape)');
+        }, 1000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burghausen Castle Promotional Flyer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f0f0f0;
+            padding: 20px;
+        }
+
+        .flyer-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .flyer {
+            width: 100%;
+            aspect-ratio: 1 / 1.414; /* A4 ratio */
+            background: linear-gradient(135deg, #8B4513 0%, #6d3510 100%);
+            position: relative;
+            overflow: hidden;
+            color: white;
+        }
+
+        /* Decorative medieval pattern background */
+        .flyer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                repeating-linear-gradient(45deg, transparent, transparent 20px, rgba(255,255,255,0.03) 20px, rgba(255,255,255,0.03) 40px),
+                repeating-linear-gradient(-45deg, transparent, transparent 20px, rgba(255,255,255,0.03) 20px, rgba(255,255,255,0.03) 40px);
+            opacity: 0.5;
+        }
+
+        .disclaimer-banner {
+            background: linear-gradient(135deg, #ff6b6b, #ffa500);
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 10px;
+            font-weight: bold;
+            position: relative;
+            z-index: 10;
+        }
+
+        .header {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            padding: 40px 30px 30px;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4), transparent);
+        }
+
+        .castle-icon {
+            font-size: 80px;
+            margin-bottom: 10px;
+            filter: drop-shadow(0 5px 10px rgba(0,0,0,0.5));
+        }
+
+        .main-title {
+            font-size: 48px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.7);
+            font-family: 'Georgia', serif;
+        }
+
+        .subtitle {
+            font-size: 22px;
+            color: #FFD700;
+            font-style: italic;
+            margin-bottom: 5px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+        }
+
+        .guinness {
+            background: #FFD700;
+            color: #8B4513;
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 14px;
+            margin-top: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+        }
+
+        .hero-image {
+            position: relative;
+            z-index: 1;
+            height: 280px;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+                        url('../website/images/Aerial_image_of_Burghausen_Castle.jpg');
+            background-size: cover;
+            background-position: center;
+            margin: 0 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 5px solid rgba(255,215,0,0.3);
+        }
+
+        .hero-text {
+            background: rgba(139, 69, 19, 0.9);
+            padding: 15px 30px;
+            border-radius: 10px;
+            text-align: center;
+            border: 2px solid #FFD700;
+        }
+
+        .hero-stat {
+            font-size: 48px;
+            font-weight: bold;
+            color: #FFD700;
+            font-family: 'Georgia', serif;
+        }
+
+        .hero-label {
+            font-size: 18px;
+            margin-top: 5px;
+        }
+
+        .features {
+            position: relative;
+            z-index: 1;
+            padding: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .feature-box {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid rgba(255, 215, 0, 0.3);
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 36px;
+            margin-bottom: 8px;
+        }
+
+        .feature-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #FFD700;
+        }
+
+        .feature-text {
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .highlights {
+            position: relative;
+            z-index: 1;
+            background: rgba(0, 0, 0, 0.4);
+            margin: 0 30px;
+            padding: 25px;
+            border-radius: 15px;
+            border: 2px solid #FFD700;
+        }
+
+        .highlights-title {
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 15px;
+            color: #FFD700;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            text-align: center;
+        }
+
+        .highlight-item {
+            font-size: 14px;
+        }
+
+        .highlight-item::before {
+            content: '✓';
+            color: #FFD700;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        .pricing-section {
+            position: relative;
+            z-index: 1;
+            padding: 25px 30px;
+            background: linear-gradient(to right, rgba(255,215,0,0.2), rgba(255,215,0,0.1));
+            margin: 20px 30px;
+            border-radius: 15px;
+            border: 3px solid #FFD700;
+        }
+
+        .pricing-title {
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+        }
+
+        .price-box {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .price-label {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .price-amount {
+            font-size: 32px;
+            font-weight: bold;
+            color: #FFD700;
+            font-family: 'Georgia', serif;
+        }
+
+        .footer {
+            position: relative;
+            z-index: 1;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px 30px;
+            text-align: center;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 15px;
+            font-size: 13px;
+        }
+
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .contact-icon {
+            font-size: 24px;
+        }
+
+        .qr-placeholder {
+            width: 80px;
+            height: 80px;
+            background: white;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 15px auto;
+            font-size: 10px;
+            color: #333;
+            text-align: center;
+            padding: 5px;
+            font-weight: bold;
+        }
+
+        .cta {
+            background: #FFD700;
+            color: #8B4513;
+            padding: 12px 40px;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 15px 0;
+            text-transform: uppercase;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+            font-size: 24px;
+        }
+
+        .disclaimer-footer {
+            background: rgba(255, 107, 107, 0.2);
+            padding: 10px;
+            margin-top: 15px;
+            border-radius: 8px;
+            font-size: 10px;
+            border: 1px solid rgba(255, 107, 107, 0.5);
+        }
+
+        .print-note {
+            text-align: center;
+            padding: 20px;
+            background: #fff3cd;
+            border: 2px dashed #856404;
+            margin: 20px 0;
+            border-radius: 10px;
+            color: #856404;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .print-note {
+                display: none;
+            }
+            .flyer-container {
+                max-width: none;
+                box-shadow: none;
+            }
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="print-note">
+        <h2>📄 Promotional Flyer for Burghausen Castle Campaign</h2>
+        <p><strong>Instructions:</strong> This is a digital flyer design that can be:</p>
+        <ul style="text-align: left; max-width: 600px; margin: 10px auto;">
+            <li>Printed directly from your browser (Ctrl/Cmd + P)</li>
+            <li>Exported as PDF for professional printing</li>
+            <li>Used as template in Canva (recreate with images)</li>
+            <li>Shared digitally on social media</li>
+            <li>Distributed at tourist information centers</li>
+        </ul>
+        <p><strong>For final version:</strong> Replace SVG placeholders with high-quality castle photos</p>
+        <button onclick="window.print()" style="padding: 10px 30px; background: #8B4513; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; margin-top: 10px;">Print Flyer</button>
+    </div>
+
+    <div class="flyer-container">
+        <div class="flyer">
+            <div class="disclaimer-banner">
+                ⚠️ NON-COMMERCIAL STUDENT PROJECT - ITM-B-3: Digital & Services Marketing - European Campus Rottal-Inn
+            </div>
+
+            <div class="header">
+                <div class="castle-icon">🏰</div>
+                <h1 class="main-title">Burghausen Castle</h1>
+                <p class="subtitle">Experience 1000 Years of History</p>
+                <span class="guinness">🏆 Guinness World Record Holder</span>
+            </div>
+
+            <div class="hero-image">
+                <div class="hero-text">
+                    <div class="hero-stat">1,051m</div>
+                    <div class="hero-label">WORLD'S LONGEST CASTLE</div>
+                </div>
+            </div>
+
+            <div class="features">
+                <div class="feature-box">
+                    <div class="feature-icon">🏛️</div>
+                    <div class="feature-title">5 Museums</div>
+                    <div class="feature-text">Art, History & Photography</div>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon">🌄</div>
+                    <div class="feature-title">Panoramic Views</div>
+                    <div class="feature-text">See 3 Countries at Once</div>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon">⚔️</div>
+                    <div class="feature-title">Never Conquered</div>
+                    <div class="feature-text">Impenetrable Fortress</div>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon">📸</div>
+                    <div class="feature-title">Instagram Paradise</div>
+                    <div class="feature-text">Every Corner is Photo-Worthy</div>
+                </div>
+            </div>
+
+            <div class="highlights">
+                <div class="highlights-title">What You'll Experience</div>
+                <div class="highlights-grid">
+                    <div class="highlight-item">6 Courtyards</div>
+                    <div class="highlight-item">Gothic Architecture</div>
+                    <div class="highlight-item">Medieval Chapel</div>
+                    <div class="highlight-item">Ducal Apartments</div>
+                    <div class="highlight-item">Treasury Museum</div>
+                    <div class="highlight-item">Castle Gardens</div>
+                    <div class="highlight-item">Gift Shop</div>
+                    <div class="highlight-item">Guided Tours</div>
+                    <div class="highlight-item">Events & Festivals</div>
+                </div>
+            </div>
+
+            <div class="pricing-section">
+                <div class="pricing-title">💶 Visitor Pricing</div>
+                <div class="pricing-grid">
+                    <div class="price-box">
+                        <div class="price-label">Castle Grounds</div>
+                        <div class="price-amount">FREE</div>
+                    </div>
+                    <div class="price-box">
+                        <div class="price-label">Museums Pass</div>
+                        <div class="price-amount">€8</div>
+                        <div style="font-size: 12px; margin-top: 5px;">Adults</div>
+                    </div>
+                    <div class="price-box">
+                        <div class="price-label">Guided Tour</div>
+                        <div class="price-amount">€12</div>
+                        <div style="font-size: 12px; margin-top: 5px;">90 minutes</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>Burg 48<br>84489 Burghausen<br>Bavaria, Germany</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>+49 8677 4659<br>info@burghausen-castle.com</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>Daily 9:00 - 18:00<br>(Summer Season)</div>
+                    </div>
+                </div>
+
+                <div class="qr-placeholder">
+                    QR CODE<br>
+                    Scan to Visit<br>
+                    Website
+                </div>
+
+                <div class="cta">Book Your Visit Today!</div>
+
+                <div class="social-icons">
+                    📷 Instagram | 👥 Facebook | 🎵 TikTok
+                    <br>
+                    <strong>@burghausen_official</strong>
+                </div>
+
+                <div class="disclaimer-footer">
+                    <strong>ACADEMIC DISCLAIMER:</strong> This flyer is created as part of a study assignment for ITM-B-3: Digital & Services Marketing at European Campus Rottal-Inn (Winter Semester 2025/26). Non-commercial educational use only.
+                    <br><br>
+                    🤖 <em>Design elements and layout created for educational demonstration. Some images would be AI-generated (DALL-E/Midjourney) or sourced from free stock photos in final version.</em>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="print-note">
+        <h3>📋 Flyer Distribution Strategy</h3>
+        <p><strong>Where to distribute:</strong></p>
+        <ul style="text-align: left; max-width: 700px; margin: 10px auto;">
+            <li><strong>Tourist Information Centers:</strong> Munich, Salzburg, Passau</li>
+            <li><strong>Hotels & Hostels:</strong> Bavaria region (50km radius)</li>
+            <li><strong>Train Stations:</strong> Munich, Salzburg, Burghausen</li>
+            <li><strong>Universities:</strong> Student travel boards (backpacker demographic)</li>
+            <li><strong>Cultural Centers:</strong> Museums, theaters, historical societies</li>
+            <li><strong>Travel Agencies:</strong> Specializing in European tours</li>
+            <li><strong>Digital Version:</strong> PDF download on website, email campaigns</li>
+        </ul>
+        <p><strong>Print Specifications:</strong></p>
+        <ul style="text-align: left; max-width: 700px; margin: 10px auto;">
+            <li>Size: A4 (210 x 297 mm)</li>
+            <li>Format: Full color, double-sided optional</li>
+            <li>Paper: 200gsm glossy for professional look</li>
+            <li>Quantity: 500-1000 for initial campaign (free printing via university resources or online print services)</li>
+        </ul>
+    </div>
+
+    <script>
+        console.log('🏰 Burghausen Castle Promotional Flyer Loaded');
+        console.log('📄 Ready to print or save as PDF');
+        console.log('⚠️ Student Project - Non-commercial');
+    </script>
+</body>
+</html>

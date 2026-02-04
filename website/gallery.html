@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Burghausen Castle Photos & Virtual Tour</title>
+    <meta name="description" content="Browse stunning photos of Burghausen Castle, the world's longest castle. Explore virtual tours, visitor photos, and historical images.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="disclaimer">
+        ⚠️ DISCLAIMER: This website is non-commercial and is part of a study assignment for Digital & Services Marketing, European Campus Rottal-Inn.
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🏰 Burghausen Castle</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="visit.html">Plan Your Visit</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="vr-tour.html"><i class="fas fa-vr-cardboard"></i> VR Tour</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header" style="background-image: url('images/Aerial_image_of_Burghausen_Castle.jpg'); background-size: cover; background-position: center;">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1>Photo Gallery</h1>
+            <p>Explore the beauty and grandeur of the world's longest castle</p>
+        </div>
+    </section>
+
+    <!-- Gallery Categories -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="gallery-filter-btn active" data-filter="all">All Photos</button>
+                <button class="gallery-filter-btn" data-filter="architecture">Architecture</button>
+                <button class="gallery-filter-btn" data-filter="views">Scenic Views</button>
+                <button class="gallery-filter-btn" data-filter="museums">Museums</button>
+                <button class="gallery-filter-btn" data-filter="events">Events</button>
+                <button class="gallery-filter-btn" data-filter="seasons">Seasons</button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Architecture Photos -->
+                <div class="gallery-item" data-category="architecture">
+                    <div class="gallery-placeholder" style="background-image: url('images/image00004.jpeg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Main Castle Gate</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="architecture">
+                    <div class="gallery-placeholder" style="background-image: url('images/PHOTO-2026-02-02-22-31-42.jpg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Gothic Architecture</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="architecture">
+                    <div class="gallery-placeholder" style="background-image: url('images/PHOTO-2026-02-02-22-31-42 2.jpg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Castle Chapel</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <!-- Scenic Views -->
+                <div class="gallery-item" data-category="views">
+                    <div class="gallery-placeholder" style="background-image: url('images/Aerial_image_of_Burghausen_Castle.jpg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                            <p>Drone shot showing the full 1,051-meter length stretching along the ridge.</p>
+                            <small>📷 AI-generated or stock photo placeholder</small>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Aerial View</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="views">
+                    <div class="gallery-placeholder" style="background-image: url('images/germany-bavaria-burghausen-city-view-of-old-town-and-castle-salzach-river-RT68X7.jpg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>River Valley</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="views">
+                    <div class="gallery-placeholder" style="background-image: url('images/PHOTO-2026-02-02-22-31-43.jpg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Sunset Views</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <!-- Museums -->
+                <div class="gallery-item" data-category="museums">
+                    <div class="gallery-placeholder" style="background-image: url('images/historic-hall-burghausen-castle-dates-th-century-historic-hall-burghausen-castle-dates-th-century-296351997.webp'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Art Gallery</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="museums">
+                    <div class="gallery-placeholder" style="background-image: url('images/torwartstube.jpg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Castle Treasury</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="museums">
+                    <div class="gallery-placeholder" style="background-image: url('images/PHOTO-2026-02-02-22-31-48.jpg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Historic Rooms</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <!-- Events -->
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-placeholder">
+                        <div class="placeholder-content">
+                            <h3>⚔️ Medieval Tournament</h3>
+                            <p>Knights in full armor during annual jousting festival.</p>
+                            <small>📷 AI-generated or stock photo placeholder</small>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Knight Tournament</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-placeholder">
+                        <div class="placeholder-content">
+                            <h3>🎺 Jazz Festival</h3>
+                            <p>Live performance during Burghausen International Jazz Week.</p>
+                            <small>📷 AI-generated or stock photo placeholder</small>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Jazz Concert</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-placeholder">
+                        <div class="placeholder-content">
+                            <h3>🎄 Christmas Market</h3>
+                            <p>Medieval Christmas market with candles and traditional crafts.</p>
+                            <small>📷 AI-generated or stock photo placeholder</small>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Holiday Market</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <!-- Seasons -->
+                <div class="gallery-item" data-category="seasons">
+                    <div class="gallery-placeholder">
+                        <div class="placeholder-content">
+                            <h3>🌸 Spring Blossoms</h3>
+                            <p>Castle gardens in full bloom with cherry blossoms.</p>
+                            <small>📷 AI-generated or stock photo placeholder</small>
+                        </div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Springtime</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="seasons">
+                    <div class="gallery-placeholder" style="background-image: url('images/0a19a9bf146c7eb24a3f323da2332cb944eb4f4b-1920x1280.jpg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Summer Castle</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="seasons">
+                    <div class="gallery-placeholder" style="background-image: url('images/PHOTO-2026-02-02-22-31-43 2.jpg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Fall Scenery</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="seasons">
+                    <div class="gallery-placeholder" style="background-image: url('images/PHOTO-2026-02-02-22-31-48 3.jpg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Snowy Castle</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <!-- Additional scenic shots -->
+                <div class="gallery-item" data-category="architecture views">
+                    <div class="gallery-placeholder" style="background-image: url('images/PHOTO-2026-02-02-22-31-42 2.jpg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Night Photography</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="architecture">
+                    <div class="gallery-placeholder" style="background-image: url('images/PHOTO-2026-02-02-22-31-48.jpg'); background-size: cover; background-position: center; min-height: 300px;">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Historical Details</h3>
+                        <p>Click to enlarge</p>
+                    </div>
+                </div>
+
+                <!-- Video Gallery Items -->
+                <div class="gallery-item" data-category="videos">
+                    <div class="gallery-placeholder" style="background: #000; min-height: 300px; position: relative;">
+                        <video controls loop style="width: 100%; height: 300px; object-fit: cover;">
+                            <source src="images/Storyboard 1.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>🎥 Castle Storyboard</h3>
+                        <p>Click to play</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="videos">
+                    <div class="gallery-placeholder" style="background: #000; min-height: 300px; position: relative;">
+                        <video controls loop style="width: 100%; height: 300px; object-fit: cover;">
+                            <source src="images/VIDEO-2026-02-02-22-31-42.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>🎥 Castle Tour</h3>
+                        <p>Click to play</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="videos">
+                    <div class="gallery-placeholder" style="background: #000; min-height: 300px; position: relative;">
+                        <video controls loop style="width: 100%; height: 300px; object-fit: cover;">
+                            <source src="images/VIDEO-2026-02-02-22-31-43.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>🎥 Virtual Walkthrough</h3>
+                        <p>Click to play</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="videos events">
+                    <div class="gallery-placeholder" style="background: #000; min-height: 300px; position: relative;">
+                        <video controls loop style="width: 100%; height: 300px; object-fit: cover;">
+                            <source src="images/VIDEO-2026-02-02-22-31-47.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>🎥 Festival Highlights</h3>
+                        <p>Click to play</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="videos events">
+                    <div class="gallery-placeholder" style="background: #000; min-height: 300px; position: relative;">
+                        <video controls loop style="width: 100%; height: 300px; object-fit: cover;">
+                            <source src="images/VIDEO-2026-02-02-22-31-47 2.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>🎥 Event Experiences</h3>
+                        <p>Click to play</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-note">
+                <p>📸 <strong>Photography Note:</strong> These are placeholder representations. In the final implementation, high-quality photographs would be sourced from:</p>
+                <ul>
+                    <li>Professional photography commissioned for the campaign</li>
+                    <li>AI-generated images using tools like DALL-E, Midjourney, or Stable Diffusion (with disclosure)</li>
+                    <li>Free stock photo sites (Unsplash, Pexels) for similar castles</li>
+                    <li>User-generated content from visitors (with permission)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Photo Contest -->
+    <section class="photo-contest">
+        <div class="container">
+            <h2 class="section-title">Share Your Castle Moments</h2>
+            <p class="section-subtitle">Tag us #BurghausenCastle for a chance to be featured!</p>
+            
+            <div class="contest-info">
+                <div class="contest-card">
+                    <h3>📸 Instagram Photo Contest</h3>
+                    <p>Share your best Burghausen Castle photo with #BurghausenCastle and @burghausen_official</p>
+                    <p><strong>Monthly Prize:</strong> Free guided tour for 2 + €50 gift shop voucher</p>
+                    <button class="btn btn-primary">Contest Rules</button>
+                </div>
+
+                <div class="user-photos-grid">
+                    <div class="user-photo-placeholder">
+                        <p>@traveler_max<br>"Sunset magic! 🌅"</p>
+                    </div>
+                    <div class="user-photo-placeholder">
+                        <p>@wanderlust_anna<br>"Medieval dreams 🏰"</p>
+                    </div>
+                    <div class="user-photo-placeholder">
+                        <p>@photo_enthusiast<br>"Architecture perfection!"</p>
+                    </div>
+                    <div class="user-photo-placeholder">
+                        <p>@family_adventures<br>"Best day trip ever!"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="download-section">
+        <div class="container">
+            <h2 class="section-title">High-Resolution Images</h2>
+            <p>Free wallpapers and images for personal use (non-commercial)</p>
+            
+            <div class="download-grid">
+                <div class="download-card">
+                    <h3>Desktop Wallpapers</h3>
+                    <p>4K resolution images perfect for your desktop background</p>
+                    <button class="btn btn-secondary">Download Pack</button>
+                </div>
+                <div class="download-card">
+                    <h3>Mobile Wallpapers</h3>
+                    <p>Optimized for smartphone screens</p>
+                    <button class="btn btn-secondary">Download Pack</button>
+                </div>
+                <div class="download-card">
+                    <h3>Virtual Backgrounds</h3>
+                    <p>For video calls - bring the castle to your meetings!</p>
+                    <button class="btn btn-secondary">Download Pack</button>
+                </div>
+            </div>
+
+            <p class="download-note">
+                📝 <em>All images are for personal, non-commercial use only. For commercial licensing, please contact us.</em>
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Burghausen Castle</h3>
+                    <p>World's Longest Castle<br>
+                    Burghausen, Bavaria, Germany</p>
+                    <div class="social-links">
+                        <a href="#">📷 Instagram</a>
+                        <a href="#">👥 Facebook</a>
+                        <a href="#">🎵 TikTok</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About the Castle</a></li>
+                        <li><a href="visit.html">Visitor Information</a></li>
+                        <li><a href="events.html">Events Calendar</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Visit Us</h3>
+                    <p>📍 Burg 48, 84489 Burghausen<br>
+                    📞 +49 8677 4659<br>
+                    ✉️ info@burghausen-castle.com<br>
+                    🕒 Open daily 9:00 - 18:00</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Stay updated with latest events and offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Burghausen Castle Digital Marketing Campaign | Student Project - Non-Commercial</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
